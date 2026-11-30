@@ -35,4 +35,7 @@ public class Nodes {
     public void setPartOfSolution(boolean partOfSolution) {
         this.partOfSolution = partOfSolution;
     }
+    public boolean isPartOfSolution() {
+        return partOfSolution;
+    }
 }

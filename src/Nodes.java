@@ -1,10 +1,16 @@
 public class Nodes {
 
     private int nodeId;
+// JS: Very good idea to store these!
     private Nodes[] adjacent;
+// JS: One letter variable names are deadly for class members.  Very tough then to search
+// int he editor.  Consider using something more dignified: xcoord, xvalue, etc.  
     private int x;
     private int y;
     private boolean visited;
+
+// JS: being "part of solution" does not say as much as it could. 
+// Consider identifying the preceding node. 
     private boolean partOfSolution;
     private State state;
 

@@ -1,7 +1,14 @@
+
+// JS: Please delete this.  This is getting imported and messing you up. 
+// It refers to a Node class that exists in a standard Java library. 
 import org.w3c.dom.Node;
 
 public class Solver {
 
+    // JS: You logic is good here, but you need not pass in the entire path.
+    // The path can be tracked implicitly in the node objects, by having each node
+    // store the previous node in the path.  This is very like your 'setPartOfSolution.'
+    // Your recursion logic is quite correct!
     public boolean escape(Nodes[] path){
         int lastIndex =0;
 

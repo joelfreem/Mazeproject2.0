@@ -1,3 +1,5 @@
+// JS: Please get rid of this, as you are using Arcs.java as your main.  
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 //

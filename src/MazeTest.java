@@ -2,6 +2,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+// JS: Good for you for making use of unit tests!
+// It is better to put them in a separate 'test' directory,
+// so it is clear wht is production code and what is tests.  
 class MazeTest {
     @Test
     public void testMaze(){

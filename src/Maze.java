@@ -4,9 +4,9 @@ public class Maze {
     private Nodes startNode;
     private Nodes endNode;
 
-    public Maze(Nodes[] nodes, Arcs[] arches, Nodes startNode, Nodes endNode) {
+    public Maze(Nodes[] nodes, Arcs[] arcs, Nodes startNode, Nodes endNode) {
         this.nodes = nodes;
-        this.arches = arches;
+        this.arches = arcs;
         this.startNode = startNode;
         this.endNode = endNode;
     }
